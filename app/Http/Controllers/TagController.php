@@ -43,7 +43,9 @@ class TagController extends Controller
 
     public function edit(Tag $tag)
     {
-        return view('tags.edit', compact('tag'));
+        $products = \App\Models\Product::orderBy('name')->get();
+
+        return view('tags.edit', compact('tag', 'products'));
     }
 
     public function update(TagRequest $request, Tag $tag)

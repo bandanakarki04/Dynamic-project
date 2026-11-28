@@ -27,5 +27,6 @@ Route::get('/cases/create', [CaseRecordController::class, 'create']);
 Route::post('/cases', [CaseRecordController::class, 'store']);
 Route::get('/problems/{problem}/solutions', [CaseRecordController::class, 'solutionsForProblem'])
     ->name('problems.solutions');
-
+Route::get('/cases', [CaseRecordController::class, 'index'])
+    ->name('cases.index');
 require __DIR__.'/auth.php';

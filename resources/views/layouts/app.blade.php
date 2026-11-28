@@ -19,7 +19,10 @@
         <a href="/products">Products</a>
         <a href="/tags">Tags</a>
         <a href="/kpis">KPIs</a>
-        <a href="/cases/create">Cases</a>
+        <a href="{{ route('cases.index') }}"
+        class="{{ request()->routeIs('cases.*') ? 'active' : '' }}">
+            Cases
+        </a>
     </nav>
 </header>
 

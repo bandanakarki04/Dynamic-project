@@ -64,6 +64,11 @@ nav a {
     font-weight: 600;
     transition: background .18s ease, color .18s ease;
 }
+nav a.active {
+    font-weight: 900;
+    color: #ffffff;
+    background: rgba(255,255,255,.20);
+}
 
 nav a:hover, nav a:focus-visible {
     color: #fff;

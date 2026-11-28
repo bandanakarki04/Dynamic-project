@@ -12,7 +12,9 @@ class CaseRecordController extends Controller
 {
     public function index()
     {
-        $cases = CaseRecord::all();
+        $cases = CaseRecord::with(['problem', 'solution', 'kpi'])
+                ->latest()
+                ->get();
 
         return view('cases.index', compact('cases'));
     }
